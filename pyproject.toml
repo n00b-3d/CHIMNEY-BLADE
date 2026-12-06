@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vertical-blades"
+version = "1.0.0"
+description = "CHIMNEY-BLADE: Parametric 100% 3D-printed modular vertical chimney rack for mini PCs, docks, and desktop switches (PETG + OpenFOAM CFD + MakerWorld OpenSCAD)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "PolyForm-Noncommercial-1.0.0 (code) / CC-BY-NC-SA-4.0 (models & docs)" }
+dependencies = [
+    "build123d>=0.7.0",
+    "numpy>=1.24.0",
+    "trimesh>=4.0.0",
+]
+
+[project.optional-dependencies]
+cfd = [
+    "matplotlib>=3.7.0",
+    "scipy>=1.10.0",
+]
+dev = [
+    "pytest>=7.4.0",
+]
+
+[project.scripts]
+vertical-blades = "vertical_blades.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/n00b-3d/CHIMNEY-BLADE"
+Repository = "https://github.com/n00b-3d/CHIMNEY-BLADE"
+Issues = "https://github.com/n00b-3d/CHIMNEY-BLADE/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["vertical_blades*"]
+
+[tool.setuptools.package-data]
+vertical_blades = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

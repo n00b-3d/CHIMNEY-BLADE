@@ -1,0 +1,19 @@
+# CHIMNEY-BLADE // Parametric Vertical Blades Rack — Dual-Layer Noncommercial Licensing
+
+This project uses two complementary, community-friendly noncommercial licenses so that **makers, homelabbers, and researchers can freely download, print, customize, remix, and share**, while **preventing blatant commercial resale or proprietary lock-in**:
+
+1. **3D Models, CAD Outputs, OpenSCAD Customizer, CFD Visuals & Documentation (`CC BY-NC-SA 4.0`)**
+   - Covers: `openscad/*.scad`, `.stl`, `.step`, `.3mf`, `.gcode`, `cfd/*.png`, `docs/*`, `README.md`, and published Printables / MakerWorld listings.
+   - License: **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International**
+   - Full text: [`LICENSE-MODELS`](LICENSE-MODELS) — Canonical URL: <https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode>
+   - You MAY: print for yourself/friends at cost, remix, resize, add hardware modules, and redistribute remixes under `CC BY-NC-SA 4.0` with attribution.
+   - You MAY NOT: sell physical prints, print-on-demand kits, or digital files commercially without explicit written permission from the author.
+
+2. **Parametric Generator Code, Simulation Scripts, Tests & Agent Skill (`PolyForm-Noncommercial-1.0.0`)**
+   - Covers: `vertical_blades/**/*.py`, `vertical_blades/*.json`, `cfd/*.py`, `tests/**/*.py`, `.agents/skills/**/*`.
+   - License: **PolyForm Noncommercial License 1.0.0**
+   - Full text: [`LICENSE-CODE`](LICENSE-CODE) — Canonical URL: <https://polyformproject.org/licenses/noncommercial/1.0.0/>
+   - You MAY: run, study, fork, modify, and contribute PRs for any noncommercial purpose (personal homelab, education, non-profit research, community remixes).
+   - You MAY NOT: use this software to run a commercial printing/hardware product service or sell derivative generators commercially without a separate commercial license from the author.
+
+See [`LICENSING.md`](LICENSING.md) for a plain-English FAQ and attribution template.

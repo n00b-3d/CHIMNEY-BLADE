@@ -1,0 +1,134 @@
+{
+  "combo_id": "homelab_cluster_5bay_2fan",
+  "fan_count": 2,
+  "modes": {
+    "mode1_no_fan": {
+      "mesh": {
+        "cells_line": "cells:            473303",
+        "skewness": "Max skewness = 3.098727546 OK.",
+        "status": "Mesh OK"
+      },
+      "q_fan_cfm": 4.0,
+      "q_per_fan_cfm": [
+        2.96,
+        1.06
+      ],
+      "dp_fan_used_pa": 0.0,
+      "p_plenum_pa": 1.97,
+      "v_chimney_peak_ms": 2.63,
+      "devices": {
+        "dev0_mac_mini_m4": {
+          "shell_c": 55.3,
+          "name": "Apple Mac mini (M4 / M5 / M6, 2024-2026)",
+          "rpm": 3758,
+          "q_cfm": 6.24,
+          "t_intake_c": 34.0,
+          "t_exhaust_c": 49.3,
+          "t_die_c": 96.5
+        },
+        "dev0_upper_mac_mini_m4": {
+          "shell_c": 76.1,
+          "name": "40Gbps Thunderbolt NVMe Enclosure"
+        },
+        "dev1_beelink_ser8": {
+          "shell_c": 48.1,
+          "name": "Beelink SER8 / SER9 Ryzen Mini PC",
+          "rpm": 3328,
+          "q_cfm": 8.68,
+          "t_intake_c": 33.8,
+          "t_exhaust_c": 45.0,
+          "t_die_c": 86.3
+        },
+        "dev1_upper_beelink_ser8": {
+          "shell_c": 66.1,
+          "name": "Upper Cable / SSD Expansion Deck"
+        },
+        "dev2_asus_nuc14_tall": {
+          "shell_c": 70.5,
+          "name": "ASUS / Intel NUC 14 Pro (Tall)",
+          "rpm": 3081,
+          "q_cfm": 8.1,
+          "t_intake_c": 29.0,
+          "t_exhaust_c": 40.9,
+          "t_die_c": 83.0
+        },
+        "dev2_upper_asus_nuc14_tall": {
+          "shell_c": 53.5,
+          "name": "Upper NVMe / PSU Brick Pocket"
+        },
+        "dev3_caldigit_ts4": {
+          "shell_c": 74.8,
+          "name": "CalDigit TS4 Thunderbolt 4 Dock"
+        },
+        "dev4_netgear_gs308": {
+          "shell_c": 52.3,
+          "name": "Netgear GS308 / GS108 / TP-Link TL-SG108 8-Port Switch"
+        }
+      }
+    },
+    "mode3_fan_on_a12x25_5v": {
+      "mesh": {
+        "cells_line": "cells:            475438",
+        "skewness": "Max skewness = 3.098727546 OK.",
+        "status": "Mesh OK"
+      },
+      "q_fan_cfm": 23.0,
+      "q_per_fan_cfm": [
+        12.8,
+        10.21
+      ],
+      "dp_fan_used_pa": 15.59,
+      "p_plenum_pa": 12.76,
+      "v_chimney_peak_ms": 4.82,
+      "devices": {
+        "dev0_mac_mini_m4": {
+          "shell_c": 49.6,
+          "name": "Apple Mac mini (M4 / M5 / M6, 2024-2026)",
+          "rpm": 3615,
+          "q_cfm": 6.02,
+          "t_intake_c": 32.2,
+          "t_exhaust_c": 48.0,
+          "t_die_c": 95.7
+        },
+        "dev0_upper_mac_mini_m4": {
+          "shell_c": 75.9,
+          "name": "40Gbps Thunderbolt NVMe Enclosure"
+        },
+        "dev1_beelink_ser8": {
+          "shell_c": 46.6,
+          "name": "Beelink SER8 / SER9 Ryzen Mini PC",
+          "rpm": 3239,
+          "q_cfm": 8.47,
+          "t_intake_c": 32.3,
+          "t_exhaust_c": 43.8,
+          "t_die_c": 85.4
+        },
+        "dev1_upper_beelink_ser8": {
+          "shell_c": 66.0,
+          "name": "Upper Cable / SSD Expansion Deck"
+        },
+        "dev2_asus_nuc14_tall": {
+          "shell_c": 67.1,
+          "name": "ASUS / Intel NUC 14 Pro (Tall)",
+          "rpm": 3029,
+          "q_cfm": 7.98,
+          "t_intake_c": 27.7,
+          "t_exhaust_c": 39.9,
+          "t_die_c": 82.2
+        },
+        "dev2_upper_asus_nuc14_tall": {
+          "shell_c": 53.5,
+          "name": "Upper NVMe / PSU Brick Pocket"
+        },
+        "dev3_caldigit_ts4": {
+          "shell_c": 73.1,
+          "name": "CalDigit TS4 Thunderbolt 4 Dock"
+        },
+        "dev4_netgear_gs308": {
+          "shell_c": 51.7,
+          "name": "Netgear GS308 / GS108 / TP-Link TL-SG108 8-Port Switch"
+        }
+      }
+    }
+  }
+}

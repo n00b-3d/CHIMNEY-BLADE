@@ -1,0 +1,129 @@
+{
+  "combo_id": "rpi5_cluster_5pi_nvme",
+  "rack_depth_mm": 158.0,
+  "fan_x_centers_mm": [
+    0.0
+  ],
+  "rack_bbox_mm": [
+    -68.7,
+    71.3,
+    -79.0,
+    79.0,
+    -0.0,
+    272.0
+  ],
+  "areas_m2": {
+    "rack_enclosure": 0.6028293132245524,
+    "fan_frame_hub": 0.03608138547759465,
+    "dev0_rpi5_dual": 0.021773000000000004,
+    "dev0_upper_rpi5_dual": 0.021773000000000004,
+    "dev1_rpi5_dual": 0.021773000000000004,
+    "dev1_upper_rpi5_dual": 0.021773000000000004,
+    "dev2_rpi5_nvme_bay": 0.021773000000000004,
+    "dev2_upper_rpi5_nvme_bay": 0.020967999999999997
+  },
+  "devices": [
+    {
+      "index": 0,
+      "id": "rpi5_dual",
+      "name": "Dual Raspberry Pi 5 (Flirc / Official Case, Lower + Upper)",
+      "patch": "dev0_rpi5_dual",
+      "tdp_watts": 12.0,
+      "bbox_mm": [
+        -60.05,
+        -31.55,
+        -33.5,
+        33.5,
+        60.5,
+        154.5
+      ],
+      "has_blower": false,
+      "q_shell_w": 12.0
+    },
+    {
+      "index": 0,
+      "id": "upper_rpi5_dual",
+      "name": "Second Raspberry Pi 5 (Flirc Case)",
+      "patch": "dev0_upper_rpi5_dual",
+      "tdp_watts": 12.0,
+      "q_shell_w": 12.0,
+      "bbox_mm": [
+        -60.05,
+        -31.55,
+        -33.5,
+        33.5,
+        168.0,
+        262.0
+      ],
+      "has_blower": false
+    },
+    {
+      "index": 1,
+      "id": "rpi5_dual",
+      "name": "Dual Raspberry Pi 5 (Flirc / Official Case, Lower + Upper)",
+      "patch": "dev1_rpi5_dual",
+      "tdp_watts": 12.0,
+      "bbox_mm": [
+        -14.25,
+        14.25,
+        -33.5,
+        33.5,
+        60.5,
+        154.5
+      ],
+      "has_blower": false,
+      "q_shell_w": 12.0
+    },
+    {
+      "index": 1,
+      "id": "upper_rpi5_dual",
+      "name": "Second Raspberry Pi 5 (Flirc Case)",
+      "patch": "dev1_upper_rpi5_dual",
+      "tdp_watts": 12.0,
+      "q_shell_w": 12.0,
+      "bbox_mm": [
+        -14.25,
+        14.25,
+        -33.5,
+        33.5,
+        168.0,
+        262.0
+      ],
+      "has_blower": false
+    },
+    {
+      "index": 2,
+      "id": "rpi5_nvme_bay",
+      "name": "Raspberry Pi 5 + Dual High-Speed NVMe Bay",
+      "patch": "dev2_rpi5_nvme_bay",
+      "tdp_watts": 12.0,
+      "bbox_mm": [
+        31.55,
+        60.05,
+        -33.5,
+        33.5,
+        60.5,
+        154.5
+      ],
+      "has_blower": false,
+      "q_shell_w": 12.0
+    },
+    {
+      "index": 2,
+      "id": "upper_rpi5_nvme_bay",
+      "name": "Dual High-Speed M.2 NVMe Enclosures (2x 40Gbps)",
+      "patch": "dev2_upper_rpi5_nvme_bay",
+      "tdp_watts": 24.0,
+      "q_shell_w": 24.0,
+      "bbox_mm": [
+        29.8,
+        61.8,
+        -52.5,
+        52.5,
+        168.0,
+        220.0
+      ],
+      "has_blower": false
+    }
+  ]
+}

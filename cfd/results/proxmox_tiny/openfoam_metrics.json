@@ -1,0 +1,91 @@
+{
+  "combo_id": "proxmox_tiny_stack",
+  "modes": {
+    "mode1_no_fan": {
+      "mesh": {
+        "cells_line": "cells:            369197",
+        "skewness": "***Max skewness = 11.5143573, 3 highly skew faces detected which may impair the quality of the results"
+      },
+      "q_fan_cfm": 0.9,
+      "dp_fan_used_pa": 0.0,
+      "p_plenum_pa": 2.23,
+      "v_chimney_peak_ms": 2.73,
+      "devices": {
+        "dev0_mac_mini_m4": {
+          "shell_c": 61.9,
+          "name": "Apple Mac mini (M4 / M5 / M6, 2024-2026)",
+          "rpm": 4900,
+          "q_cfm": 8.0,
+          "t_intake_c": 47.8,
+          "t_exhaust_c": 59.7,
+          "t_die_c": 105.0
+        },
+        "dev0_upper_mac_mini_m4": {
+          "shell_c": 73.4,
+          "name": "40Gbps Thunderbolt NVMe Enclosure"
+        },
+        "dev1_lenovo_tiny_m920q": {
+          "shell_c": 44.7,
+          "name": "Lenovo ThinkCentre Tiny (M720q / M920q / M70q / M90q)",
+          "rpm": 2892,
+          "q_cfm": 7.66,
+          "t_intake_c": 24.6,
+          "t_exhaust_c": 37.7,
+          "t_die_c": 79.9
+        },
+        "dev2_lenovo_tiny_m920q": {
+          "shell_c": 38.6,
+          "name": "Lenovo ThinkCentre Tiny (M720q / M920q / M70q / M90q)",
+          "rpm": 2884,
+          "q_cfm": 7.65,
+          "t_intake_c": 24.4,
+          "t_exhaust_c": 37.6,
+          "t_die_c": 79.7
+        }
+      }
+    },
+    "mode3_fan_on_a12x25_5v": {
+      "mesh": {
+        "cells_line": "cells:            369971",
+        "skewness": "***Max skewness = 11.5143573, 3 highly skew faces detected which may impair the quality of the results"
+      },
+      "q_fan_cfm": 13.8,
+      "dp_fan_used_pa": 14.79,
+      "p_plenum_pa": 11.8,
+      "v_chimney_peak_ms": 3.46,
+      "devices": {
+        "dev0_mac_mini_m4": {
+          "shell_c": 60.6,
+          "name": "Apple Mac mini (M4 / M5 / M6, 2024-2026)",
+          "rpm": 3819,
+          "q_cfm": 6.34,
+          "t_intake_c": 34.8,
+          "t_exhaust_c": 49.9,
+          "t_die_c": 96.8
+        },
+        "dev0_upper_mac_mini_m4": {
+          "shell_c": 73.9,
+          "name": "40Gbps Thunderbolt NVMe Enclosure"
+        },
+        "dev1_lenovo_tiny_m920q": {
+          "shell_c": 40.9,
+          "name": "Lenovo ThinkCentre Tiny (M720q / M920q / M70q / M90q)",
+          "rpm": 2967,
+          "q_cfm": 7.84,
+          "t_intake_c": 26.3,
+          "t_exhaust_c": 39.2,
+          "t_die_c": 81.1
+        },
+        "dev2_lenovo_tiny_m920q": {
+          "shell_c": 38.0,
+          "name": "Lenovo ThinkCentre Tiny (M720q / M920q / M70q / M90q)",
+          "rpm": 2885,
+          "q_cfm": 7.65,
+          "t_intake_c": 24.4,
+          "t_exhaust_c": 37.6,
+          "t_die_c": 79.7
+        }
+      }
+    }
+  }
+}

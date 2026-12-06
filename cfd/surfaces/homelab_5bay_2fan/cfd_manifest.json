@@ -1,0 +1,184 @@
+{
+  "combo_id": "homelab_cluster_5bay_2fan",
+  "rack_depth_mm": 158.0,
+  "fan_x_centers_mm": [
+    0.0,
+    137.9
+  ],
+  "rack_bbox_mm": [
+    -69.53,
+    245.27,
+    -79.0,
+    79.0,
+    -0.0,
+    272.0
+  ],
+  "areas_m2": {
+    "rack_enclosure": 1.152641951445801,
+    "fan_frame_hub": 0.07216276882130752,
+    "dev0_mac_mini_m4_intake": 0.006072000000000001,
+    "dev0_mac_mini_m4_exhaust": 0.006072000000000001,
+    "dev0_mac_mini_m4": 0.05828080124664306,
+    "dev0_upper_mac_mini_m4": 0.015943999401092528,
+    "dev1_beelink_ser8_intake": 0.01619200000000001,
+    "dev1_beelink_ser8_exhaust": 0.005751999999999998,
+    "dev1_beelink_ser8": 0.061342000488281256,
+    "dev1_upper_beelink_ser8": 0.014976000000000001,
+    "dev2_asus_nuc14_tall_intake": 0.01619200000000001,
+    "dev2_asus_nuc14_tall_exhaust": 0.005751999999999998,
+    "dev2_asus_nuc14_tall": 0.05169400437927246,
+    "dev2_upper_asus_nuc14_tall": 0.017949999999999997,
+    "dev3_caldigit_ts4": 0.053202,
+    "dev4_netgear_gs308": 0.04843400000000002
+  },
+  "devices": [
+    {
+      "index": 0,
+      "id": "mac_mini_m4",
+      "name": "Apple Mac mini (M4 / M5 / M6, 2024-2026)",
+      "patch": "dev0_mac_mini_m4",
+      "tdp_watts": 65.0,
+      "bbox_mm": [
+        -60.83,
+        -10.73,
+        -63.5,
+        63.5,
+        60.5,
+        187.5
+      ],
+      "has_blower": true,
+      "blower_model": "mac_m4",
+      "q_shell_w": 13.0,
+      "q_air_w": 52.0,
+      "intake_patch": "dev0_mac_mini_m4_intake",
+      "exhaust_patch": "dev0_mac_mini_m4_exhaust"
+    },
+    {
+      "index": 0,
+      "id": "upper_mac_mini_m4",
+      "name": "40Gbps Thunderbolt NVMe Enclosure",
+      "patch": "dev0_upper_mac_mini_m4",
+      "tdp_watts": 12.0,
+      "q_shell_w": 12.0,
+      "bbox_mm": [
+        -41.28,
+        -25.28,
+        -52.5,
+        52.5,
+        198.0,
+        250.0
+      ],
+      "has_blower": false
+    },
+    {
+      "index": 1,
+      "id": "beelink_ser8",
+      "name": "Beelink SER8 / SER9 Ryzen Mini PC",
+      "patch": "dev1_beelink_ser8",
+      "tdp_watts": 65.0,
+      "bbox_mm": [
+        15.65,
+        60.35,
+        -67.5,
+        67.5,
+        60.5,
+        195.5
+      ],
+      "has_blower": true,
+      "blower_model": "tiny_65w",
+      "q_shell_w": 12.0,
+      "q_air_w": 53.0,
+      "intake_patch": "dev1_beelink_ser8_intake",
+      "exhaust_patch": "dev1_beelink_ser8_exhaust"
+    },
+    {
+      "index": 1,
+      "id": "upper_beelink_ser8",
+      "name": "Upper Cable / SSD Expansion Deck",
+      "patch": "dev1_upper_beelink_ser8",
+      "tdp_watts": 8.0,
+      "q_shell_w": 8.0,
+      "bbox_mm": [
+        28.25,
+        44.25,
+        -52.5,
+        52.5,
+        198.0,
+        246.0
+      ],
+      "has_blower": false
+    },
+    {
+      "index": 2,
+      "id": "asus_nuc14_tall",
+      "name": "ASUS / Intel NUC 14 Pro (Tall)",
+      "patch": "dev2_asus_nuc14_tall",
+      "tdp_watts": 65.0,
+      "bbox_mm": [
+        82.22,
+        136.22,
+        -56.0,
+        56.0,
+        60.5,
+        177.5
+      ],
+      "has_blower": true,
+      "blower_model": "tiny_65w",
+      "q_shell_w": 12.0,
+      "q_air_w": 53.0,
+      "intake_patch": "dev2_asus_nuc14_tall_intake",
+      "exhaust_patch": "dev2_asus_nuc14_tall_exhaust"
+    },
+    {
+      "index": 2,
+      "id": "upper_asus_nuc14_tall",
+      "name": "Upper NVMe / PSU Brick Pocket",
+      "patch": "dev2_upper_asus_nuc14_tall",
+      "tdp_watts": 8.0,
+      "q_shell_w": 8.0,
+      "bbox_mm": [
+        97.22,
+        117.22,
+        -52.5,
+        52.5,
+        198.0,
+        253.0
+      ],
+      "has_blower": false
+    },
+    {
+      "index": 3,
+      "id": "caldigit_ts4",
+      "name": "CalDigit TS4 Thunderbolt 4 Dock",
+      "patch": "dev3_caldigit_ts4",
+      "tdp_watts": 20.0,
+      "bbox_mm": [
+        154.59,
+        196.59,
+        -56.5,
+        56.5,
+        60.5,
+        201.5
+      ],
+      "has_blower": false,
+      "q_shell_w": 20.0
+    },
+    {
+      "index": 4,
+      "id": "netgear_gs308",
+      "name": "Netgear GS308 / GS108 / TP-Link TL-SG108 8-Port Switch",
+      "patch": "dev4_netgear_gs308",
+      "tdp_watts": 6.0,
+      "bbox_mm": [
+        209.97,
+        238.97,
+        -52.5,
+        52.5,
+        60.5,
+        218.5
+      ],
+      "has_blower": false,
+      "q_shell_w": 6.0
+    }
+  ]
+}

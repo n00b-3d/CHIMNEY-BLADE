@@ -1,0 +1,27 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+
+# CAD / CFD build scratch
+out/
+tmp/
+*.tmp
+*.log
+*.bak
+
+# OpenFOAM heavy runtime cases & temp surface STLs (keep manifest JSON and results)
+cfd/cases/
+cfd/surfaces/**/*.stl
+openfoam_work/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

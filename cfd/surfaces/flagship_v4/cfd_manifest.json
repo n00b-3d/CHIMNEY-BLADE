@@ -1,0 +1,102 @@
+{
+  "combo_id": "flagship_mac_hades_switch",
+  "rack_depth_mm": 158.0,
+  "rack_bbox_mm": [
+    -67.45,
+    106.45,
+    -79.0,
+    79.0,
+    -0.0,
+    272.0
+  ],
+  "areas_m2": {
+    "rack_enclosure": 0.6468090555712537,
+    "fan_frame_hub": 0.03608138547759465,
+    "dev0_mac_mini_m4_intake": 0.006072000000000001,
+    "dev0_mac_mini_m4_exhaust": 0.006072000000000001,
+    "dev0_mac_mini_m4": 0.058280800277709946,
+    "dev0_upper_mac_mini_m4": 0.015943999999999996,
+    "dev1_hades_canyon_intake": 0.029000000461578374,
+    "dev1_hades_canyon_exhaust": 0.010359999382019043,
+    "dev1_hades_canyon": 0.09545779514579779,
+    "dev2_netgear_gs308": 0.04843400000000002
+  },
+  "devices": [
+    {
+      "index": 0,
+      "id": "mac_mini_m4",
+      "name": "Apple Mac mini (M4 / M5 / M6, 2024-2026)",
+      "patch": "dev0_mac_mini_m4",
+      "tdp_watts": 65.0,
+      "bbox_mm": [
+        -58.75,
+        -8.65,
+        -63.5,
+        63.5,
+        60.5,
+        187.5
+      ],
+      "has_blower": true,
+      "blower_model": "mac_m4",
+      "q_shell_w": 13.0,
+      "q_air_w": 52.0,
+      "intake_patch": "dev0_mac_mini_m4_intake",
+      "exhaust_patch": "dev0_mac_mini_m4_exhaust"
+    },
+    {
+      "index": 0,
+      "id": "upper_mac_mini_m4",
+      "name": "40Gbps Thunderbolt NVMe Enclosure",
+      "patch": "dev0_upper_mac_mini_m4",
+      "tdp_watts": 12.0,
+      "q_shell_w": 12.0,
+      "bbox_mm": [
+        -39.2,
+        -23.2,
+        -52.5,
+        52.5,
+        198.0,
+        250.0
+      ],
+      "has_blower": false
+    },
+    {
+      "index": 1,
+      "id": "hades_canyon",
+      "name": "Intel Hades Canyon NUC (NUC8i7HVK / NUC8i7HNK)",
+      "patch": "dev1_hades_canyon",
+      "tdp_watts": 100.0,
+      "bbox_mm": [
+        16.1,
+        59.6,
+        -71.0,
+        71.0,
+        47.8,
+        268.8
+      ],
+      "has_blower": true,
+      "blower_model": "hades_nuc",
+      "q_shell_w": 15.0,
+      "q_air_w": 85.0,
+      "intake_patch": "dev1_hades_canyon_intake",
+      "exhaust_patch": "dev1_hades_canyon_exhaust"
+    },
+    {
+      "index": 2,
+      "id": "netgear_gs308",
+      "name": "Netgear GS308 / GS108 / TP-Link TL-SG108 8-Port Switch",
+      "patch": "dev2_netgear_gs308",
+      "tdp_watts": 6.0,
+      "bbox_mm": [
+        71.15,
+        100.15,
+        -52.5,
+        52.5,
+        60.5,
+        218.5
+      ],
+      "has_blower": false,
+      "q_shell_w": 6.0
+    }
+  ]
+}

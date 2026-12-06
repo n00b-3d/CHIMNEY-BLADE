@@ -1,0 +1,60 @@
+{
+  "type": "filament",
+  "name": "CHIMNEY-BLADE Thermal-Safe PETG (250C / 75C PEI)",
+  "from": "User",
+  "instantiation": "true",
+  "filament_type": [
+    "PETG"
+  ],
+  "filament_settings_id": [
+    "CHIMNEY-BLADE Thermal-Safe PETG"
+  ],
+  "nozzle_temperature": [
+    "250"
+  ],
+  "nozzle_temperature_initial_layer": [
+    "250"
+  ],
+  "textured_plate_temp": [
+    "75"
+  ],
+  "textured_plate_temp_initial_layer": [
+    "75"
+  ],
+  "hot_plate_temp": [
+    "75"
+  ],
+  "hot_plate_temp_initial_layer": [
+    "75"
+  ],
+  "temperature_vitrification": [
+    "80"
+  ],
+  "fan_min_speed": [
+    "20"
+  ],
+  "fan_max_speed": [
+    "35"
+  ],
+  "overhang_fan_speed": [
+    "95"
+  ],
+  "close_fan_the_first_x_layers": [
+    "4"
+  ],
+  "slow_down_layers": [
+    "2"
+  ],
+  "filament_density": [
+    "1.27"
+  ],
+  "filament_flow_ratio": [
+    "0.98"
+  ],
+  "filament_colour": [
+    "#CFD5DD"
+  ],
+  "filament_notes": [
+    "Thermal-Safe PETG ONLY (never PLA). Sustained 180W-250W mini-PC rack duty."
+  ]
+}

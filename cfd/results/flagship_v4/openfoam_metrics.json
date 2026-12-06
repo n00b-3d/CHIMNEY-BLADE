@@ -1,0 +1,119 @@
+{
+  "combo_id": "flagship_mac_hades_switch",
+  "modes": {
+    "mode1_no_fan": {
+      "mesh": {
+        "cells_line": "cells:            272160",
+        "skewness": "***Max skewness = 5.883074214, 52 highly skew faces detected which may impair the quality of the results"
+      },
+      "q_fan_cfm": 3.3,
+      "dp_fan_used_pa": 0.0,
+      "p_plenum_pa": 2.07,
+      "v_chimney_peak_ms": 1.89,
+      "devices": {
+        "dev0_mac_mini_m4": {
+          "shell_c": 53.0,
+          "name": "Apple Mac mini (M4 / M5 / M6, 2024-2026)",
+          "rpm": 3803,
+          "q_cfm": 6.31,
+          "t_intake_c": 34.6,
+          "t_exhaust_c": 49.7,
+          "t_die_c": 96.7
+        },
+        "dev0_upper_mac_mini_m4": {
+          "shell_c": 74.6,
+          "name": "40Gbps Thunderbolt NVMe Enclosure"
+        },
+        "dev1_hades_canyon": {
+          "shell_c": 55.8,
+          "name": "Intel Hades Canyon NUC (NUC8i7HVK / NUC8i7HNK)",
+          "rpm": 3832,
+          "q_cfm": 12.14,
+          "t_intake_c": 32.5,
+          "t_exhaust_c": 45.4,
+          "t_die_c": 85.3
+        },
+        "dev2_netgear_gs308": {
+          "shell_c": 55.3,
+          "name": "Netgear GS308 / GS108 / TP-Link TL-SG108 8-Port Switch"
+        }
+      }
+    },
+    "mode2_fan_off": {
+      "mesh": {
+        "cells_line": "cells:            272161",
+        "skewness": "***Max skewness = 5.883074214, 52 highly skew faces detected which may impair the quality of the results"
+      },
+      "q_fan_cfm": 2.4,
+      "dp_fan_used_pa": 0.0,
+      "p_plenum_pa": 1.8,
+      "v_chimney_peak_ms": 1.9,
+      "devices": {
+        "dev0_mac_mini_m4": {
+          "shell_c": 51.9,
+          "name": "Apple Mac mini (M4 / M5 / M6, 2024-2026)",
+          "rpm": 3806,
+          "q_cfm": 6.32,
+          "t_intake_c": 34.6,
+          "t_exhaust_c": 49.7,
+          "t_die_c": 96.7
+        },
+        "dev0_upper_mac_mini_m4": {
+          "shell_c": 74.3,
+          "name": "40Gbps Thunderbolt NVMe Enclosure"
+        },
+        "dev1_hades_canyon": {
+          "shell_c": 62.7,
+          "name": "Intel Hades Canyon NUC (NUC8i7HVK / NUC8i7HNK)",
+          "rpm": 3854,
+          "q_cfm": 12.2,
+          "t_intake_c": 32.9,
+          "t_exhaust_c": 45.7,
+          "t_die_c": 85.5
+        },
+        "dev2_netgear_gs308": {
+          "shell_c": 60.0,
+          "name": "Netgear GS308 / GS108 / TP-Link TL-SG108 8-Port Switch"
+        }
+      }
+    },
+    "mode3_fan_on_a12x25_5v": {
+      "mesh": {
+        "cells_line": "cells:            272161",
+        "skewness": "***Max skewness = 5.883074214, 52 highly skew faces detected which may impair the quality of the results"
+      },
+      "q_fan_cfm": 12.0,
+      "dp_fan_used_pa": 15.42,
+      "p_plenum_pa": 11.73,
+      "v_chimney_peak_ms": 3.37,
+      "devices": {
+        "dev0_mac_mini_m4": {
+          "shell_c": 48.4,
+          "name": "Apple Mac mini (M4 / M5 / M6, 2024-2026)",
+          "rpm": 3620,
+          "q_cfm": 6.03,
+          "t_intake_c": 32.3,
+          "t_exhaust_c": 48.1,
+          "t_die_c": 95.7
+        },
+        "dev0_upper_mac_mini_m4": {
+          "shell_c": 74.7,
+          "name": "40Gbps Thunderbolt NVMe Enclosure"
+        },
+        "dev1_hades_canyon": {
+          "shell_c": 56.0,
+          "name": "Intel Hades Canyon NUC (NUC8i7HVK / NUC8i7HNK)",
+          "rpm": 3792,
+          "q_cfm": 12.01,
+          "t_intake_c": 31.8,
+          "t_exhaust_c": 44.8,
+          "t_die_c": 84.9
+        },
+        "dev2_netgear_gs308": {
+          "shell_c": 55.0,
+          "name": "Netgear GS308 / GS108 / TP-Link TL-SG108 8-Port Switch"
+        }
+      }
+    }
+  }
+}

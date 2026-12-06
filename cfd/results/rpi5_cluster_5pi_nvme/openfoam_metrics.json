@@ -1,0 +1,84 @@
+{
+  "combo_id": "rpi5_cluster_5pi_nvme",
+  "fan_count": 1,
+  "modes": {
+    "mode1_no_fan": {
+      "mesh": {
+        "cells_line": "cells:            270024",
+        "skewness": "***Max skewness = 11.04758702, 42 highly skew faces detected which may impair the quality of the results"
+      },
+      "q_fan_cfm": 0.3,
+      "q_per_fan_cfm": [
+        0.33
+      ],
+      "dp_fan_used_pa": 0.0,
+      "p_plenum_pa": 2.12,
+      "v_chimney_peak_ms": 0.99,
+      "devices": {
+        "dev0_rpi5_dual": {
+          "shell_c": 94.7,
+          "name": "Dual Raspberry Pi 5 (Flirc / Official Case, Lower + Upper)"
+        },
+        "dev0_upper_rpi5_dual": {
+          "shell_c": 79.8,
+          "name": "Second Raspberry Pi 5 (Flirc Case)"
+        },
+        "dev1_rpi5_dual": {
+          "shell_c": 105.3,
+          "name": "Dual Raspberry Pi 5 (Flirc / Official Case, Lower + Upper)"
+        },
+        "dev1_upper_rpi5_dual": {
+          "shell_c": 82.9,
+          "name": "Second Raspberry Pi 5 (Flirc Case)"
+        },
+        "dev2_rpi5_nvme_bay": {
+          "shell_c": 94.5,
+          "name": "Raspberry Pi 5 + Dual High-Speed NVMe Bay"
+        },
+        "dev2_upper_rpi5_nvme_bay": {
+          "shell_c": 172.7,
+          "name": "Dual High-Speed M.2 NVMe Enclosures (2x 40Gbps)"
+        }
+      }
+    },
+    "mode3_fan_on_a12x25_5v": {
+      "mesh": {
+        "cells_line": "cells:            271402",
+        "skewness": "***Max skewness = 11.04758702, 42 highly skew faces detected which may impair the quality of the results"
+      },
+      "q_fan_cfm": 13.7,
+      "q_per_fan_cfm": [
+        13.65
+      ],
+      "dp_fan_used_pa": 14.84,
+      "p_plenum_pa": 12.45,
+      "v_chimney_peak_ms": 1.01,
+      "devices": {
+        "dev0_rpi5_dual": {
+          "shell_c": 85.7,
+          "name": "Dual Raspberry Pi 5 (Flirc / Official Case, Lower + Upper)"
+        },
+        "dev0_upper_rpi5_dual": {
+          "shell_c": 74.8,
+          "name": "Second Raspberry Pi 5 (Flirc Case)"
+        },
+        "dev1_rpi5_dual": {
+          "shell_c": 78.2,
+          "name": "Dual Raspberry Pi 5 (Flirc / Official Case, Lower + Upper)"
+        },
+        "dev1_upper_rpi5_dual": {
+          "shell_c": 81.9,
+          "name": "Second Raspberry Pi 5 (Flirc Case)"
+        },
+        "dev2_rpi5_nvme_bay": {
+          "shell_c": 86.6,
+          "name": "Raspberry Pi 5 + Dual High-Speed NVMe Bay"
+        },
+        "dev2_upper_rpi5_nvme_bay": {
+          "shell_c": 172.0,
+          "name": "Dual High-Speed M.2 NVMe Enclosures (2x 40Gbps)"
+        }
+      }
+    }
+  }
+}

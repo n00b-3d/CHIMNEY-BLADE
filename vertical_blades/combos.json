@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0.0",
+  "combos": {
+    "flagship_mac_hades_switch": {
+      "id": "flagship_mac_hades_switch",
+      "title": "Flagship Compute + Network Stack (Mac mini + Hades Canyon NUC + Netgear GS308)",
+      "description": "Original CHIMNEY-BLADE flagship stack: Apple Mac mini M4/M5/M6 (+ upper 40Gbps NVMe), Intel Hades Canyon NUC8i7HVK (100W), and Netgear GS308/GS108 8-port switch with optional Noctua NF-A12x25 5V updraft plinth.",
+      "rack_depth_mm": 158.0,
+      "devices": ["mac_mini_m4", "hades_canyon", "netgear_gs308"],
+      "plinth_groups": [
+        ["mac_mini_m4", "hades_canyon"],
+        ["netgear_gs308"]
+      ]
+    },
+    "apple_creator_desk": {
+      "id": "apple_creator_desk",
+      "title": "Apple Creator + Homelab Edge Stack (Mac mini + CalDigit TS4 + Dual RPi 5)",
+      "description": "Minimalist Mac creator desktop chimney: Apple Mac mini M4/M5/M6 (+ upper NVMe), CalDigit TS4 Thunderbolt 4 dock, and stacked Dual Raspberry Pi 5 nodes.",
+      "rack_depth_mm": 158.0,
+      "devices": ["mac_mini_m4", "caldigit_ts4", "rpi5_dual"],
+      "plinth_groups": [
+        ["mac_mini_m4", "caldigit_ts4"],
+        ["rpi5_dual"]
+      ]
+    },
+    "compact_sff_homelab": {
+      "id": "compact_sff_homelab",
+      "title": "Compact SFF Homelab (Beelink SER8/SER9 + ASUS NUC 14 Pro Tall + Netgear GS308)",
+      "description": "High-density x86 homelab cluster: AMD Ryzen Beelink SER8/SER9, ASUS NUC 14 Pro Tall, and Netgear GS308/TP-Link TL-SG108 8-port switch.",
+      "rack_depth_mm": 158.0,
+      "devices": ["beelink_ser8", "asus_nuc14_tall", "netgear_gs308"],
+      "plinth_groups": [
+        ["beelink_ser8", "asus_nuc14_tall"],
+        ["netgear_gs308"]
+      ]
+    },
+    "mini_cluster_unifi": {
+      "id": "mini_cluster_unifi",
+      "title": "Mini Cluster + 2.5GbE Switch (Mac mini + Dual RPi 5 + UniFi Flex 2.5G-8)",
+      "description": "2.5GbE desk-side cluster combining Apple Mac mini M4/M5/M6, stacked Dual Raspberry Pi 5 nodes, and Ubiquiti UniFi Flex 2.5G-8 switch.",
+      "rack_depth_mm": 158.0,
+      "devices": ["mac_mini_m4", "rpi5_dual", "unifi_flex_25g"],
+      "plinth_groups": [
+        ["mac_mini_m4", "rpi5_dual"],
+        ["unifi_flex_25g"]
+      ]
+    },
+    "proxmox_tiny_stack": {
+      "id": "proxmox_tiny_stack",
+      "title": "Proxmox Tiny Homelab (Mac mini + 2x Lenovo ThinkCentre Tiny M920q/M720q)",
+      "description": "Deep-Homelab 198mm series: Apple Mac mini M4/M5/M6 paired with two Lenovo ThinkCentre Tiny nodes (M720q/M920q/M70q/M90q) running Proxmox VE.",
+      "rack_depth_mm": 198.0,
+      "devices": ["mac_mini_m4", "lenovo_tiny_m920q", "lenovo_tiny_m920q"],
+      "target_fans": 1,
+      "plinth_groups": [
+        ["mac_mini_m4", "lenovo_tiny_m920q"],
+        ["lenovo_tiny_m920q"]
+      ]
+    },
+    "homelab_cluster_5bay_2fan": {
+      "id": "homelab_cluster_5bay_2fan",
+      "title": "5-Bay Homelab Cluster with Dual Active Fans (N=5 Devices, K=2 Noctua 5V)",
+      "description": "Full N-device x K-fan modular rack demonstration: Apple Mac mini M4/M5/M6, Beelink SER8/SER9, ASUS NUC 14 Pro Tall, CalDigit TS4 dock, and Netgear GS308 switch partitioned across three 220mm-bed-fitting plinths with 2x Noctua NF-A12x25 5V updraft fans.",
+      "rack_depth_mm": 158.0,
+      "devices": ["mac_mini_m4", "beelink_ser8", "asus_nuc14_tall", "caldigit_ts4", "netgear_gs308"],
+      "target_fans": 2,
+      "plinth_groups": [
+        ["mac_mini_m4", "beelink_ser8"],
+        ["asus_nuc14_tall", "caldigit_ts4"],
+        ["netgear_gs308"]
+      ]
+    },
+    "rpi5_cluster_5pi_nvme": {
+      "id": "rpi5_cluster_5pi_nvme",
+      "title": "All-Pi 5 Homelab Cluster (5x Raspberry Pi 5 + Dual High-Speed NVMe, K=1 Fan)",
+      "description": "Drop-in homelab k3s/Docker Raspberry Pi 5 cluster: 5x Raspberry Pi 5 nodes + 2x high-speed 40Gbps M.2 NVMe drives inside three interlocking 45.8mm chimney blades atop a single 137.4mm Noctua NF-A12x25 5V updraft plinth (fits 220mm bed in just 4 prints).",
+      "rack_depth_mm": 158.0,
+      "devices": ["rpi5_dual", "rpi5_dual", "rpi5_nvme_bay"],
+      "target_fans": 1,
+      "plinth_groups": [
+        ["rpi5_dual", "rpi5_dual", "rpi5_nvme_bay"]
+      ]
+    },
+    "mac_mini_llm_cluster_4x": {
+      "id": "mac_mini_llm_cluster_4x",
+      "title": "All-Mac mini Local LLM Cluster (4x Mac mini M4/M5/M6 + 4x 40Gbps NVMe, K=2 Fans)",
+      "description": "308W distributed local LLM inference node cluster (MLX / Exo / llama.cpp): 4x Apple Mac mini M4/M5/M6 (+ 4x upper 40Gbps NVMe model-weights drives) across two 145mm 2-bay plinths with 2x Noctua NF-A12x25 5V updraft fans.",
+      "rack_depth_mm": 158.0,
+      "devices": ["mac_mini_m4", "mac_mini_m4", "mac_mini_m4", "mac_mini_m4"],
+      "target_fans": 2,
+      "plinth_groups": [
+        ["mac_mini_m4", "mac_mini_m4"],
+        ["mac_mini_m4", "mac_mini_m4"]
+      ]
+    }
+  }
+}
