@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import os
 import re
+import struct
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -51,3 +52,45 @@ def test_no_personal_identifiers_in_public_repo():
         for pat in pats:
             m = pat.search(txt)
             assert m is None, f"Personal identifier {pat.pattern!r} leaked in {path}: {m.group(0)!r}"
+
+
+def test_no_image_metadata_or_timestamp_filenames():
+    forbidden_markers = {0xE1, 0xE2, 0xEC, 0xED, 0xEE, 0xFE}
+    forbidden_bytes = (b"Exif", b"http://ns.adobe.com/xap", b"Photoshop")
+
+    for path in ROOT.rglob("*"):
+        if not path.is_file():
+            continue
+        if any(part in {".git", "__pycache__", ".pytest_cache"} for part in path.parts):
+            continue
+        assert not re.match(r"^(?:PXL_|IMG_20)\d+", path.name), (
+            f"Raw timestamp camera filename leaked: {path.name}"
+        )
+        if path.suffix.lower() not in {".jpg", ".jpeg"}:
+            continue
+
+        data = path.read_bytes()
+        assert data[:2] == b"\xff\xd8", f"{path} invalid JPEG SOI"
+        assert data[-2:] == b"\xff\xd9", f"{path} has trailing post-EOI bytes"
+
+        pos = 2
+        n = len(data)
+        while pos < n - 1:
+            assert data[pos] == 0xFF, f"Malformed JPEG marker alignment in {path}"
+            while pos < n and data[pos] == 0xFF:
+                pos += 1
+            marker = data[pos]
+            pos += 1
+            if marker == 0x00 or (0xD0 <= marker <= 0xD7) or marker == 0xD8:
+                continue
+            if marker == 0xDA:  # SOS
+                break
+            assert marker != 0xD9, f"Unexpected premature EOI in {path}"
+            assert marker not in forbidden_markers, (
+                f"Forbidden metadata segment 0x{marker:02X} present in {path}"
+            )
+            seg_len = struct.unpack(">H", data[pos:pos + 2])[0]
+            pos += seg_len
+
+        for sig in forbidden_bytes:
+            assert sig not in data, f"Forbidden metadata signature {sig!r} present in {path}"

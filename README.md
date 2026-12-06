@@ -9,6 +9,16 @@
 | :---: | :---: | :---: |
 | ![Flagship Front Iso](assets/renders/flagship_mac_hades_switch_front_iso.png) | ![Flagship Rear Iso](assets/renders/flagship_mac_hades_switch_rear_iso.png) | ![5-Bay 2-Fan Homelab Iso](assets/renders/homelab_cluster_5bay_2fan_front_iso.png) |
 
+### Real Printed Build Photos (PETG, EXIF-Stripped)
+
+| Live Front Desk Build (Mac mini + Hades Canyon) | Rear Full-Height I/O Doorways & Snap-Studs | Top Updraft Chimney Hex Mesh |
+| :---: | :---: | :---: |
+| ![Real Front Desk Build](assets/photos/real_print_01_front_desk.jpg) | ![Real Rear I/O Cabling](assets/photos/real_print_02_rear_io_cabling.jpg) | ![Real Top Chimney Hex Mesh](assets/photos/real_print_03_top_chimney_mesh.jpg) |
+
+| Metallic Silver PETG Blades on PEI Plate (No Internal Supports) | Space Grey PETG Plinths Mid-Print (`Tree` Supports) |
+| :---: | :---: |
+| ![Real Blades on PEI Bed](assets/photos/real_print_04_blades_on_bed.jpg) | ![Real Plinths Printing with Tree Supports](assets/photos/real_print_05_plinth_tree_supports.jpg) |
+
 ---
 
 ## Key Features
